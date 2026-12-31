@@ -1,4 +1,4 @@
-# Birdeye (Solana data)
+# Birdeye Data
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,9 +64,64 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Birdeye (Solana data) provides a comprehensive token tracking and analytics platform for Solana and other blockchain ecosystems. It offers live price data, charts, trade histories, and advanced metrics such as supercharts and perps. Users can explore trending tokens, discover market trends, and access detailed token information through an intuitive web interface and API. The service aims to empower traders, developers, and analysts with real-time on-chain data and insights across multiple chains including Solana, BNB Chain, Ethereum, and more.
+Birdeye Data provides on‑chain cryptocurrency data across Solana and EVM‑compatible blockchains. It offers real‑time token prices, historical OHLCV candles, trade activity, liquidity metrics, holder distributions, and wallet profit‑and‑loss calculations. The service is designed for traders, developers, and institutions needing reliable, customizable blockchain intelligence via a RESTful API with API‑key authentication.
 
-**Areas:** Company · Blockchain · Data · Analytics · Token
+**Areas:** Company · Blockchain · Data · Analytics · Tokens
+
+## Birdeye Data on APIs.io
+
+Everything profiled for Birdeye Data is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/birdeye-so/](https://apis.io/providers/birdeye-so/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Birdeye Data API](https://apis.io/apis/birdeye-so/data-api/) — Token prices, OHLCV, trades, liquidity, holders and wallet PnL on Solana and EVM chains, over REST with an API key. Contract is the provider's own published…
+- [Birdeye Data x402 API](https://apis.io/apis/birdeye-so/resources-api/) — Birdeye Data pay-per-request x402 routes as documented publicly: 66 operations. Contract generated from the documentation by API Evangelist (2026-10-27);…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [birdeye-so-mcp.yml](https://apis.io/servers/birdeye-so/birdeye-so-mcp-yml/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetDefiHistoryPriceResponse](https://apis.io/schemas/birdeye-so/birdeye-so-get-defi-history-price-response/)
+- [GetDefiMultiPriceResponse](https://apis.io/schemas/birdeye-so/birdeye-so-get-defi-multi-price-response/)
+- [GetDefiOhlcvPairResponse](https://apis.io/schemas/birdeye-so/birdeye-so-get-defi-ohlcv-pair-response/)
+- [GetDefiOhlcvResponse](https://apis.io/schemas/birdeye-so/birdeye-so-get-defi-ohlcv-response/)
+- [GetDefiPriceResponse](https://apis.io/schemas/birdeye-so/birdeye-so-get-defi-price-response/)
+- [PostDefiMultiPriceResponse](https://apis.io/schemas/birdeye-so/birdeye-so-post-defi-multi-price-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Birdeye So Context](https://apis.io/jsonld/birdeye-so/birdeye-so-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Birdeye Data API Rules](https://apis.io/rules/birdeye-so/birdeye-so-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Birdeye Data Authentication](https://apis.io/security/birdeye-so/birdeye-so-authentication/)
+- [Birdeye Data Domain Security](https://apis.io/security/birdeye-so/birdeye-so-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Birdeye Data Plans Pricing](https://apis.io/plans/birdeye-so/birdeye-so-plans-pricing/)
 
 ## Where to find this API
 
@@ -75,13 +130,80 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://birdeye.so/)
 - [Documentation](https://docs.birdeye.so/)
 - [Getting started](https://data.birdeye.so/docs/getting-started)
+- [API reference](https://data.birdeye.so/docs/llms.txt)
+- [Pricing](https://birdeye.so/data-api/pricing)
 - [Changelog](https://data.birdeye.so/docs/changelog)
+- [Blog](https://birdeye.so/blog)
 - [Terms of service](https://data.birdeye.so/docs/resources/terms)
 - [Privacy policy](https://birdeye.so/data-api/privacy-policy)
 - [Status](https://status.birdeye.so/)
 
-**APIs profiled:** 3
-
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/birdeye-so/](https://apis.io/providers/birdeye-so/).
+**Kin Score 40.4** — developing · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 22.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 38.8 |
+| Access clarity | 63.4 |
+
+**Agent readiness 49.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/birdeye-so/](https://apis.io/providers/birdeye-so/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Birdeye Data: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/birdeye-so/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
